@@ -210,6 +210,7 @@ export default function CrearVenta() {
                 <option value="DIARIO">Diario</option>
                 <option value="SEMANAL">Semanal</option>
                 <option value="MENSUAL">Mensual</option>
+                <option value="QUINCENAL">Quincenal</option>
               </select>
             </div>
 

@@ -175,6 +175,7 @@ export default function ModalRenovarCredito({ isOpen, onClose, creditoActivo, on
                     <option value="DIARIO">Diario</option>
                     <option value="SEMANAL">Semanal</option>
                     <option value="MENSUAL">Mensual</option>
+                    <option value="QUINCENAL">Quincenal</option>
                   </select>
                 </div>
               </div>
